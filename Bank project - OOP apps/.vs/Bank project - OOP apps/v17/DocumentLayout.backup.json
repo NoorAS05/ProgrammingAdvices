@@ -1,0 +1,237 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\Global.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsUser.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsDate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDeleteScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsDeleteScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsAddNewClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsAddNewClientScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsClientListScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsClientListScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsWithDrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\clsWithDrawScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E hard drive\\c\u002B\u002B\\clsInputValidate.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\OOP\\util library project\\util library project\\clsUtil.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Bank project - OOP apps.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DD57E9F1-C539-452E-BE73-33969BB715E2}|Bank project - OOP apps\\Bank project - OOP apps.vcxproj|solutionrelative:Bank project - OOP apps\\Bank project - OOP apps.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsCurrencyMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Bank project - OOP apps\\clsCurrencyMainScreen.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Global.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Global.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\Global.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Global.h",
+              "RelativeToolTip": "Bank project - OOP apps\\Global.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-12T18:54:33.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "clsDeleteScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDeleteScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsDeleteScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDeleteScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsDeleteScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T21:28:58.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "clsAddNewClientScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsAddNewClientScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsAddNewClientScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsAddNewClientScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsAddNewClientScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T21:28:56.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "clsClientListScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsClientListScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsClientListScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsClientListScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsClientListScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T21:28:55.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "clsDate.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDate.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsDate.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsDate.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsDate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-28T21:28:55.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsWithDrawScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsWithDrawScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsWithDrawScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsWithDrawScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsWithDrawScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-24T08:28:04.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsInputValidate.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\clsInputValidate.h",
+              "RelativeDocumentMoniker": "..\\clsInputValidate.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\clsInputValidate.h",
+              "RelativeToolTip": "..\\clsInputValidate.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-24T08:20:26.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "clsCurrencyMainScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsCurrencyMainScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsCurrencyMainScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsCurrencyMainScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsCurrencyMainScreen.h",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAowFsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-24T08:12:26.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsMainScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsMainScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsMainScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsMainScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsMainScreen.h",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAHsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-24T08:07:38.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsScreen.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsScreen.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsScreen.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsScreen.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsScreen.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-22T04:39:07.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "clsUtil.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\OOP\\util library project\\util library project\\clsUtil.h",
+              "RelativeDocumentMoniker": "..\\OOP\\util library project\\util library project\\clsUtil.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\OOP\\util library project\\util library project\\clsUtil.h",
+              "RelativeToolTip": "..\\OOP\\util library project\\util library project\\clsUtil.h",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAqwP4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-21T16:36:53.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "clsUser.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsUser.h",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\clsUser.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\clsUser.h",
+              "RelativeToolTip": "Bank project - OOP apps\\clsUser.h",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAAAKsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-21T15:08:58.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bank project - OOP apps.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Bank project - OOP apps.cpp",
+              "RelativeDocumentMoniker": "Bank project - OOP apps\\Bank project - OOP apps.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Bank project - OOP apps\\Bank project - OOP apps\\Bank project - OOP apps.cpp",
+              "RelativeToolTip": "Bank project - OOP apps\\Bank project - OOP apps.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-06T18:52:34.711Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

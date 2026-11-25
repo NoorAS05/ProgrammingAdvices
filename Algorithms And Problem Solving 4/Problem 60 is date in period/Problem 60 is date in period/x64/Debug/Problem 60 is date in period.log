@@ -1,0 +1,4 @@
+﻿  Problem 60 is date in period.cpp
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 60 is date in period\Problem 60 is date in period\Problem 60 is date in period.cpp(61,1): warning C4715: 'DaysInMonth': not all control paths return a value
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 60 is date in period\Problem 60 is date in period\Problem 60 is date in period.cpp(167,1): warning C4715: 'IsPeriodsOverlaphellishway': not all control paths return a value
+  Problem 60 is date in period.vcxproj -> D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 60 is date in period\x64\Debug\Problem 60 is date in period.exe

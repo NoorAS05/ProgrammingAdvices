@@ -1,0 +1,20 @@
+#pragma once
+#include "clsDblLinkedList.h"
+#include "clsMyQueue.h"
+
+template <class T>
+class clsMyStack :public clsMyQueue <T>
+{
+public : 
+	void push(T value) {
+		clsMyQueue <T>::tempNode.InsertAtBeginning(value);
+	}
+	T Top() {
+		return clsMyQueue <T>::front();
+	}
+	T Bottom() {
+		return clsMyQueue <T>::back();
+	}
+};
+
+

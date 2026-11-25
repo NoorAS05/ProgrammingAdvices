@@ -1,0 +1,9 @@
+﻿  util library project.cpp
+D:\E hard drive\c++\OOP\util library project\util library project\clsUtil.h(275,16): error C2535: 'std::string clsUtil::GenerateKey(void)': member function already defined or declared
+  (compiling source file 'util%20library%20project.cpp')
+      D:\E hard drive\c++\OOP\util library project\util library project\clsUtil.h(24,16):
+      see declaration of 'clsUtil::GenerateKey'
+  
+D:\E hard drive\c++\OOP\util library project\util library project\clsUtil.h(74,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'util%20library%20project.cpp')
+  

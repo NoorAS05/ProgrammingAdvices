@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 1\\algorithims Solutions\\p32 Power Of M\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C02F6FE2-67E9-445E-B196-9ED9C3671DCE}|p32\\p32.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 1\\algorithims Solutions\\p32 Power Of M\\p32\\p32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C02F6FE2-67E9-445E-B196-9ED9C3671DCE}|p32\\p32.vcxproj|solutionrelative:p32\\p32.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "p32.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 1\\algorithims Solutions\\p32 Power Of M\\p32\\p32.cpp",
+              "RelativeDocumentMoniker": "p32\\p32.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 1\\algorithims Solutions\\p32 Power Of M\\p32\\p32.cpp",
+              "RelativeToolTip": "p32\\p32.cpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2023-11-28T19:21:16.981Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

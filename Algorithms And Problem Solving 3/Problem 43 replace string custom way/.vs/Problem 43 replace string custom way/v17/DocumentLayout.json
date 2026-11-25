@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 43 replace string custom way\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D58E674F-A992-446C-B7E6-AE5C09712AEC}|Problem 43 replace string custom way\\Problem 43 replace string custom way.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 43 replace string custom way\\Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D58E674F-A992-446C-B7E6-AE5C09712AEC}|Problem 43 replace string custom way\\Problem 43 replace string custom way.vcxproj|solutionrelative:Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Problem 26 Upper or lower all strings.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings\\Problem 26 Upper or lower all strings.cpp",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-19T19:51:12.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 43 replace string custom way.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 43 replace string custom way\\Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp",
+              "RelativeDocumentMoniker": "Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 43 replace string custom way\\Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp",
+              "RelativeToolTip": "Problem 43 replace string custom way\\Problem 43 replace string custom way.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-19T19:23:52.721Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

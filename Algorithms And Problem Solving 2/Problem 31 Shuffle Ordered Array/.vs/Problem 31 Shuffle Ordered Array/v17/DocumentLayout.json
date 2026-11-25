@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 31 Shuffle Ordered Array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E91E2AC-9BFC-4033-9BE2-93E6A2180407}|Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9E91E2AC-9BFC-4033-9BE2-93E6A2180407}|Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.vcxproj|solutionrelative:Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 31 Shuffle Ordered Array.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp",
+              "RelativeDocumentMoniker": "Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp",
+              "RelativeToolTip": "Problem 31 Shuffle Ordered Array\\Problem 31 Shuffle Ordered Array.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2023-10-05T12:50:34.986Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

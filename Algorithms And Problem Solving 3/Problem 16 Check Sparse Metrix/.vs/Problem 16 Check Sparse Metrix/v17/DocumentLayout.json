@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 16 Check Sparse Metrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6566EC3-B236-4EE4-B5B4-10367B34850A}|Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A6566EC3-B236-4EE4-B5B4-10367B34850A}|Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.vcxproj|solutionrelative:Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 16 Check Sparse Metrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp",
+              "RelativeDocumentMoniker": "Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp*",
+              "RelativeToolTip": "Problem 16 Check Sparse Metrix\\Problem 16 Check Sparse Metrix.cpp*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACkAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-09T22:30:49.992Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 49 Find Client by Number\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F497E5E4-49B0-44CF-AB8F-985A3B0373E0}|Problem 49 Find Client by Number\\Problem 49 Find Client by Number.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F497E5E4-49B0-44CF-AB8F-985A3B0373E0}|Problem 49 Find Client by Number\\Problem 49 Find Client by Number.vcxproj|solutionrelative:Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\vector||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "vector",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\vector",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\include\\vector",
+              "ViewState": "AgIAAFMHAAAAAAAAAAApwF8HAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-10-30T19:35:06.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 49 Find Client by Number.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp",
+              "RelativeDocumentMoniker": "Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp",
+              "RelativeToolTip": "Problem 49 Find Client by Number\\Problem 49 Find Client by Number.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-30T18:01:46.203Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

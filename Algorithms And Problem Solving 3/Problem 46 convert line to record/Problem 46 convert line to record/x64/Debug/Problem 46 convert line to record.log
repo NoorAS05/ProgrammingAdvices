@@ -1,0 +1,3 @@
+﻿  Problem 46 convert line to record.cpp
+F:\c++\Algorithms And Problem Solving 3\Problem 46 convert line to record\Problem 46 convert line to record\Problem 46 convert line to record.cpp(18,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  Problem 46 convert line to record.vcxproj -> F:\c++\Algorithms And Problem Solving 3\Problem 46 convert line to record\x64\Debug\Problem 46 convert line to record.exe

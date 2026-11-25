@@ -1,0 +1,4 @@
+﻿  Project MathGame.cpp
+F:\c++\Algorithms And Problem Solving 2\Project MathGame\Project MathGame\Project MathGame.cpp(5,53): error C2365: 'div': redefinition; previous definition was 'function'
+F:\c++\Algorithms And Problem Solving 2\Project MathGame\Project MathGame\Project MathGame.cpp(5,62): error C2365: 'mix': redefinition; previous definition was 'enumerator'
+F:\c++\Algorithms And Problem Solving 2\Project MathGame\Project MathGame\Project MathGame.cpp(4,58): message : see declaration of 'mix'

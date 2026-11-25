@@ -1,0 +1,4 @@
+﻿  p22.cpp
+F:\c++\algorithims Solutions\p22\p22\p22.cpp(11,31): warning C4305: 'initializing': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p22\p22\p22.cpp(13,30): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  p22.vcxproj -> F:\c++\algorithims Solutions\p22\x64\Debug\p22.exe

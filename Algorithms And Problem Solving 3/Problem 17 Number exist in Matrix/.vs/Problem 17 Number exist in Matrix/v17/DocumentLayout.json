@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 17 Number exist in Matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B0FC68D-BEDF-4E93-A2B3-5AECB2AAB0F7}|Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B0FC68D-BEDF-4E93-A2B3-5AECB2AAB0F7}|Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.vcxproj|solutionrelative:Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 17 Number exist in Matrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp",
+              "RelativeDocumentMoniker": "Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp",
+              "RelativeToolTip": "Problem 17 Number exist in Matrix\\Problem 17 Number exist in Matrix.cpp",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAUwDMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-10T19:00:22.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

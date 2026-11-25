@@ -1,0 +1,9 @@
+﻿  input & validation library.cpp
+D:\E hard drive\c++\OOP\input & validation library\input & validation library\clsString.h(115,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'input%20&%20validation%20library.cpp')
+  
+D:\E hard drive\c++\OOP\input & validation library\input & validation library\clsString.h(136,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'input%20&%20validation%20library.cpp')
+  
+D:\E hard drive\c++\OOP\input & validation library\input & validation library\clsDate.h(142,1): warning C4715: 'clsDate::DaysInMonth': not all control paths return a value
+  input & validation library.vcxproj -> D:\E hard drive\c++\OOP\input & validation library\x64\Debug\input & validation library.exe

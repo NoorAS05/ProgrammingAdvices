@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 15 last day last month\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9425684-6A2F-4F24-818B-58F5978C7D73}|Problem 15 last day last month\\Problem 15 last day last month.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 15 last day last month\\Problem 15 last day last month\\Problem 15 last day last month.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D9425684-6A2F-4F24-818B-58F5978C7D73}|Problem 15 last day last month\\Problem 15 last day last month.vcxproj|solutionrelative:Problem 15 last day last month\\Problem 15 last day last month.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 15 last day last month.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 15 last day last month\\Problem 15 last day last month\\Problem 15 last day last month.cpp",
+              "RelativeDocumentMoniker": "Problem 15 last day last month\\Problem 15 last day last month.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 15 last day last month\\Problem 15 last day last month\\Problem 15 last day last month.cpp",
+              "RelativeToolTip": "Problem 15 last day last month\\Problem 15 last day last month.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-04T22:25:37.47Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

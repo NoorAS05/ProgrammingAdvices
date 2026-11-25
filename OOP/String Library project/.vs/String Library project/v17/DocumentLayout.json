@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB43EC29-B789-4A48-96CA-02F536F44C27}|String Library project\\String Library project.vcxproj|D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB43EC29-B789-4A48-96CA-02F536F44C27}|String Library project\\String Library project.vcxproj|solutionrelative:String Library project\\clsString.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB43EC29-B789-4A48-96CA-02F536F44C27}|String Library project\\String Library project.vcxproj|D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\String Library project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FB43EC29-B789-4A48-96CA-02F536F44C27}|String Library project\\String Library project.vcxproj|solutionrelative:String Library project\\String Library project.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsString.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\clsString.h",
+              "RelativeDocumentMoniker": "String Library project\\clsString.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\clsString.h",
+              "RelativeToolTip": "String Library project\\clsString.h",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAAAMkAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-22T17:25:07.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "String Library project.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\String Library project.cpp",
+              "RelativeDocumentMoniker": "String Library project\\String Library project.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\OOP\\String Library project\\String Library project\\String Library project.cpp",
+              "RelativeToolTip": "String Library project\\String Library project.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-22T17:24:47.464Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

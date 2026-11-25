@@ -1,0 +1,11 @@
+D:\E hard drive\c++\FirstForm\bin\Debug\FirstForm.exe.config
+D:\E hard drive\c++\FirstForm\bin\Debug\FirstForm.exe
+D:\E hard drive\c++\FirstForm\bin\Debug\FirstForm.pdb
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.csproj.AssemblyReference.cache
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.Form1.resources
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.Properties.Resources.resources
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.csproj.GenerateResource.cache
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.csproj.CoreCompileInputs.cache
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.exe
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.pdb
+D:\E hard drive\c++\FirstForm\obj\Debug\FirstForm.exe.config

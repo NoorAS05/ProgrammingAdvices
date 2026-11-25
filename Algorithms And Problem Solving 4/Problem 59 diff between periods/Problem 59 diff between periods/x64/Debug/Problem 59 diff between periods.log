@@ -1,0 +1,4 @@
+﻿  Problem 59 diff between periods.cpp
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 59 diff between periods\Problem 59 diff between periods\Problem 59 diff between periods.cpp(61,1): warning C4715: 'DaysInMonth': not all control paths return a value
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 59 diff between periods\Problem 59 diff between periods\Problem 59 diff between periods.cpp(167,1): warning C4715: 'IsPeriodsOverlaphellishway': not all control paths return a value
+  Problem 59 diff between periods.vcxproj -> D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 59 diff between periods\x64\Debug\Problem 59 diff between periods.exe

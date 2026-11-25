@@ -1,0 +1,4 @@
+﻿  p20.cpp
+F:\c++\algorithims Solutions\p20\p20\p20.cpp(11,31): warning C4305: 'initializing': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p20\p20\p20.cpp(12,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  p20.vcxproj -> F:\c++\algorithims Solutions\p20\x64\Debug\p20.exe

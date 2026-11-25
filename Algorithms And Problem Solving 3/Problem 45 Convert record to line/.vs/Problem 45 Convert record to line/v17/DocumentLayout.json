@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 45 Convert record to line\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6E62B83-850B-4CD1-9DB3-06AED225EE41}|Problem 45 Convert record to line\\Problem 45 Convert record to line.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 45 Convert record to line\\Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6E62B83-850B-4CD1-9DB3-06AED225EE41}|Problem 45 Convert record to line\\Problem 45 Convert record to line.vcxproj|solutionrelative:Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 45 Convert record to line.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 45 Convert record to line\\Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp",
+              "RelativeDocumentMoniker": "Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 45 Convert record to line\\Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp",
+              "RelativeToolTip": "Problem 45 Convert record to line\\Problem 45 Convert record to line.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-06-20T19:37:45.183Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

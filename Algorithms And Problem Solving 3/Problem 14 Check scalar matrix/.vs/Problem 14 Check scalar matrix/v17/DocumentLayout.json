@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 14 Check scalar matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C712799-798C-46CB-B67F-6703A43BCD1F}|Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7C712799-798C-46CB-B67F-6703A43BCD1F}|Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.vcxproj|solutionrelative:Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 14 Check scalar matrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp",
+              "RelativeDocumentMoniker": "Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp",
+              "RelativeToolTip": "Problem 14 Check scalar matrix\\Problem 14 Check scalar matrix.cpp",
+              "ViewState": "AQIAAB4AAAAAAAAAAADwvywAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-29T21:05:10.683Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

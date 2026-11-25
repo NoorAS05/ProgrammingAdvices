@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Project RockPaperScissors\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D20741B-7420-46FC-9D21-56C5934D1F3E}|Project RockPaperScissors\\Project RockPaperScissors.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Project RockPaperScissors\\Project RockPaperScissors\\Project RockPaperScissors.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5D20741B-7420-46FC-9D21-56C5934D1F3E}|Project RockPaperScissors\\Project RockPaperScissors.vcxproj|solutionrelative:Project RockPaperScissors\\Project RockPaperScissors.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Project RockPaperScissors.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Project RockPaperScissors\\Project RockPaperScissors\\Project RockPaperScissors.cpp",
+              "RelativeDocumentMoniker": "Project RockPaperScissors\\Project RockPaperScissors.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Project RockPaperScissors\\Project RockPaperScissors\\Project RockPaperScissors.cpp",
+              "RelativeToolTip": "Project RockPaperScissors\\Project RockPaperScissors.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2023-10-15T12:35:01.254Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

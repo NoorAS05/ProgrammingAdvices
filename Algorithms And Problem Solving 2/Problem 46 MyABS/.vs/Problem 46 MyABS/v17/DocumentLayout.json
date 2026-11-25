@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 46 MyABS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{975AD2EE-E009-4C81-807D-708E9FB10533}|Problem 46 MyABS\\Problem 46 MyABS.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 46 MyABS\\Problem 46 MyABS\\Problem 46 MyABS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{975AD2EE-E009-4C81-807D-708E9FB10533}|Problem 46 MyABS\\Problem 46 MyABS.vcxproj|solutionrelative:Problem 46 MyABS\\Problem 46 MyABS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 46 MyABS.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 46 MyABS\\Problem 46 MyABS\\Problem 46 MyABS.cpp",
+              "RelativeDocumentMoniker": "Problem 46 MyABS\\Problem 46 MyABS.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 46 MyABS\\Problem 46 MyABS\\Problem 46 MyABS.cpp",
+              "RelativeToolTip": "Problem 46 MyABS\\Problem 46 MyABS.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-30T14:52:52.97Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 48 show all clients\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{42FF9262-A001-4F3C-883F-357798F32AAE}|Problem 48 show all clients\\Problem 48 show all clients.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 48 show all clients\\Problem 48 show all clients\\Problem 48 show all clients.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{42FF9262-A001-4F3C-883F-357798F32AAE}|Problem 48 show all clients\\Problem 48 show all clients.vcxproj|solutionrelative:Problem 48 show all clients\\Problem 48 show all clients.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 48 show all clients.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 48 show all clients\\Problem 48 show all clients\\Problem 48 show all clients.cpp",
+              "RelativeDocumentMoniker": "Problem 48 show all clients\\Problem 48 show all clients.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 48 show all clients\\Problem 48 show all clients\\Problem 48 show all clients.cpp",
+              "RelativeToolTip": "Problem 48 show all clients\\Problem 48 show all clients.cpp",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-19T19:01:12.8Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

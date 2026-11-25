@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34031.279
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Problem 39 Copy only prime numbers", "Problem 39 Copy only prime numbers\Problem 39 Copy only prime numbers.vcxproj", "{22F56E2E-4469-44C7-A536-AB102C55B1CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Debug|x64.ActiveCfg = Debug|x64
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Debug|x64.Build.0 = Debug|x64
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Debug|x86.ActiveCfg = Debug|Win32
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Debug|x86.Build.0 = Debug|Win32
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Release|x64.ActiveCfg = Release|x64
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Release|x64.Build.0 = Release|x64
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Release|x86.ActiveCfg = Release|Win32
+		{22F56E2E-4469-44C7-A536-AB102C55B1CC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {31A6160F-55E9-4E89-A72B-EB229E1E25C5}
+	EndGlobalSection
+EndGlobal

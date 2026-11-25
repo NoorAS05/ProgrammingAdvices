@@ -1,0 +1,4 @@
+﻿  p21.cpp
+F:\c++\algorithims Solutions\p21\p21\p21.cpp(11,31): warning C4305: 'initializing': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p21\p21\p21.cpp(13,19): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  p21.vcxproj -> F:\c++\algorithims Solutions\p21\x64\Debug\p21.exe

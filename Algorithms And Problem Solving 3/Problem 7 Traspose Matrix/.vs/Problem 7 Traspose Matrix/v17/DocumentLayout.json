@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 7 Traspose Matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B3FA61C-55D4-491D-8F1F-93A73CAE512E}|Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B3FA61C-55D4-491D-8F1F-93A73CAE512E}|Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.vcxproj|solutionrelative:Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 7 Traspose Matrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp",
+              "RelativeDocumentMoniker": "Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp",
+              "RelativeToolTip": "Problem 7 Traspose Matrix\\Problem 7 Traspose Matrix.cpp",
+              "ViewState": "AQIAAB4AAAAAAAAAAAAAACcAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-27T19:40:52.058Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

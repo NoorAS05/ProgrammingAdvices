@@ -1,0 +1,53 @@
+﻿  Bank project - OOP apps.cpp
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(40,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(45,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(57,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(194,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(325,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsString.h(373,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsInputValidate.h(82,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsUtil.h(103,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsUtil.h(566,11): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsUser.h(174,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+      D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsUser.h(37,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(172,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+      D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(123,9):
+      see declaration of 'clsBankClient::stTransferLogRecord'
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(31,8): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(334,14): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(342,15): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsTotalBalancesScreen.h(65,74): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Bank%20project%20-%20OOP%20apps.cpp')
+  
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsBankClient.h(331,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\E hard drive\c++\Bank project - OOP apps\Bank project - OOP apps\clsUser.h(325,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Bank project - OOP apps.vcxproj -> D:\E hard drive\c++\Bank project - OOP apps\x64\Debug\Bank project - OOP apps.exe

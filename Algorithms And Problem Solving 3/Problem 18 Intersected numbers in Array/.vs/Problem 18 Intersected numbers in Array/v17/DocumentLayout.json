@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 18 Intersected numbers in Array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{239E391A-5C56-4653-BB0C-EFAE86F3B10E}|Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{239E391A-5C56-4653-BB0C-EFAE86F3B10E}|Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.vcxproj|solutionrelative:Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 18 Intersected numbers in Array.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp",
+              "RelativeDocumentMoniker": "Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp",
+              "RelativeToolTip": "Problem 18 Intersected numbers in Array\\Problem 18 Intersected numbers in Array.cpp",
+              "ViewState": "AQIAACYAAAAAAAAAAAAUwDwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-10T19:26:01.735Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

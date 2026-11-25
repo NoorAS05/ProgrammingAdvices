@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 5 number of days hours minutes seconds in a month\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9CE858A6-0F22-4CFE-B0CF-998BF63C10CD}|Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9CE858A6-0F22-4CFE-B0CF-998BF63C10CD}|Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.vcxproj|solutionrelative:Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 5 number of days hours minutes seconds in a month.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp",
+              "RelativeDocumentMoniker": "Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp",
+              "RelativeToolTip": "Problem 5 number of days hours minutes seconds in a month\\Problem 5 number of days hours minutes seconds in a month.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-12-28T14:24:26.046Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

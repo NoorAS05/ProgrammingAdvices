@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 24 Max of Random Array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36EAE724-5DD7-4DD7-8941-0F6075B1F7F2}|Problem 24 Max of Random Array\\Problem 24 Max of Random Array.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{36EAE724-5DD7-4DD7-8941-0F6075B1F7F2}|Problem 24 Max of Random Array\\Problem 24 Max of Random Array.vcxproj|solutionrelative:Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 24 Max of Random Array.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp",
+              "RelativeDocumentMoniker": "Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp",
+              "RelativeToolTip": "Problem 24 Max of Random Array\\Problem 24 Max of Random Array.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-30T14:32:08.889Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿  p18.cpp
+F:\c++\algorithims Solutions\p18\p18\p18.cpp(12,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p18\p18\p18.cpp(13,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  p18.vcxproj -> F:\c++\algorithims Solutions\p18\x64\Debug\p18.exe

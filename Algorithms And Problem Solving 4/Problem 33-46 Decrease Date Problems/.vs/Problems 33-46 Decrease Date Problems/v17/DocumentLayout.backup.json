@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problems 33-46 Decrease Date Problems\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{81228C9F-A05A-4C7C-865B-E177CEC0BBA7}|Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{81228C9F-A05A-4C7C-865B-E177CEC0BBA7}|Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.vcxproj|solutionrelative:Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problems 33-46 Decrease Date Problems.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp",
+              "RelativeDocumentMoniker": "Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp",
+              "RelativeToolTip": "Problems 33-46 Decrease Date Problems\\Problems 33-46 Decrease Date Problems.cpp",
+              "ViewState": "AgIAANQAAAAAAAAAAAAIwOwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-12T05:24:55.539Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 16 Print ALL words from AAA to ZZZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C840E3AD-7DD7-4FCA-9A14-0ACE7D0EDB61}|Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C840E3AD-7DD7-4FCA-9A14-0ACE7D0EDB61}|Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.vcxproj|solutionrelative:Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 16 Print ALL words from AAA to ZZZ.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp",
+              "RelativeDocumentMoniker": "Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp",
+              "RelativeToolTip": "Problem 16 Print ALL words from AAA to ZZZ\\Problem 16 Print ALL words from AAA to ZZZ.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-30T13:19:42.019Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

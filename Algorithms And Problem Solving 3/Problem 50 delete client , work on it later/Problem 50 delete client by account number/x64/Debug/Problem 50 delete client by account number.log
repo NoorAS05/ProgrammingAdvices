@@ -1,0 +1,4 @@
+﻿  Problem 50 delete client by account number.cpp
+F:\c++\Algorithms And Problem Solving 3\Problem 50 delete client by account number\Problem 50 delete client by account number\Problem 50 delete client by account number.cpp(35,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+F:\c++\Algorithms And Problem Solving 3\Problem 50 delete client by account number\Problem 50 delete client by account number\Problem 50 delete client by account number.cpp(142,1): error C4716: 'SaveClientsDataTofile': must return a value
+F:\c++\Algorithms And Problem Solving 3\Problem 50 delete client by account number\Problem 50 delete client by account number\Problem 50 delete client by account number.cpp(170,1): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value

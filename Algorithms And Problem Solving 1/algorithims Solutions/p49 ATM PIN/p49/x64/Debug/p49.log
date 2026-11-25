@@ -1,0 +1,3 @@
+﻿  p49.cpp
+F:\c++\algorithims Solutions\p49\p49\p49.cpp(20): warning C4715: 'Login': not all control paths return a value
+  p49.vcxproj -> F:\c++\algorithims Solutions\p49\x64\Debug\p49.exe

@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 39 join string\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D427BBC7-1C4A-4788-A51D-01792B0D45F1}|Problem 39 join string\\Problem 39 join string.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 39 join string\\Problem 39 join string\\Problem 39 join string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D427BBC7-1C4A-4788-A51D-01792B0D45F1}|Problem 39 join string\\Problem 39 join string.vcxproj|solutionrelative:Problem 39 join string\\Problem 39 join string.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 39 join string.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 39 join string\\Problem 39 join string\\Problem 39 join string.cpp",
+              "RelativeDocumentMoniker": "Problem 39 join string\\Problem 39 join string.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 39 join string\\Problem 39 join string\\Problem 39 join string.cpp",
+              "RelativeToolTip": "Problem 39 join string\\Problem 39 join string.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-25T19:47:38.499Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

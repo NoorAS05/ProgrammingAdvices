@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Problem 13 Check Identity Matrix", "Problem 13 Check Identity Matrix\Problem 13 Check Identity Matrix.vcxproj", "{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Debug|x64.ActiveCfg = Debug|x64
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Debug|x64.Build.0 = Debug|x64
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Debug|x86.ActiveCfg = Debug|Win32
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Debug|x86.Build.0 = Debug|Win32
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Release|x64.ActiveCfg = Release|x64
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Release|x64.Build.0 = Release|x64
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Release|x86.ActiveCfg = Release|Win32
+		{A2B2D7E7-BFF7-4252-9F78-B0A84419888E}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {26356E08-2732-489D-8FA1-25F862C14411}
+	EndGlobalSection
+EndGlobal

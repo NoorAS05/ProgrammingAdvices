@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 18 diff in day (negative days)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B06C042-2CB9-4431-ADF1-326665FD729C}|Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9B06C042-2CB9-4431-ADF1-326665FD729C}|Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).vcxproj|solutionrelative:Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 18 diff in day (negative days).cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp",
+              "RelativeDocumentMoniker": "Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp",
+              "RelativeToolTip": "Problem 18 diff in day (negative days)\\Problem 18 diff in day (negative days).cpp",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAkwIUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-08T04:25:01.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

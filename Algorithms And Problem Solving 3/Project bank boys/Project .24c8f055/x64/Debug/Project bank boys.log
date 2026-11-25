@@ -1,0 +1,3 @@
+﻿  Project bank boys.cpp
+F:\c++\Algorithms And Problem Solving 3\Project bank boys\Project bank boys.cpp(26,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  Project bank boys.vcxproj -> F:\c++\Algorithms And Problem Solving 3\Project bank boys\x64\Debug\Project bank boys.exe

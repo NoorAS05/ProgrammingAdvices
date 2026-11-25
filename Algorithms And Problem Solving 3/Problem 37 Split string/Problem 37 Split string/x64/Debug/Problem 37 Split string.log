@@ -1,0 +1,3 @@
+﻿  Problem 37 Split string.cpp
+D:\E hard drive\c++\Algorithms And Problem Solving 3\Problem 37 Split string\Problem 37 Split string\Problem 37 Split string.cpp(16,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  Problem 37 Split string.vcxproj -> D:\E hard drive\c++\Algorithms And Problem Solving 3\Problem 37 Split string\x64\Debug\Problem 37 Split string.exe

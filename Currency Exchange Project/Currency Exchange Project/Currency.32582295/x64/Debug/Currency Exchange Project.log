@@ -1,0 +1,34 @@
+﻿  Currency Exchange Project.cpp
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(40,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(45,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(57,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(194,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(325,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsString.h(373,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsInputValidate.h(82,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsUtil.h(103,9): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsUtil.h(566,11): warning C4244: 'return': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+  
+D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsUser.h(173,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Currency%20Exchange%20Project.cpp')
+      D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\clsUser.h(37,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+  Currency Exchange Project.vcxproj -> D:\E hard drive\c++\Currency Exchange Project\Currency Exchange Project\x64\Debug\Currency Exchange Project.exe

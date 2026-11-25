@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 44 Count Positive Numbers\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C075FC8-9A5B-4C9D-AA59-37DF6112AF55}|Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1C075FC8-9A5B-4C9D-AA59-37DF6112AF55}|Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.vcxproj|solutionrelative:Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 44 Count Positive Numbers.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp",
+              "RelativeDocumentMoniker": "Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp",
+              "RelativeToolTip": "Problem 44 Count Positive Numbers\\Problem 44 Count Positive Numbers.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-30T14:52:46.357Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

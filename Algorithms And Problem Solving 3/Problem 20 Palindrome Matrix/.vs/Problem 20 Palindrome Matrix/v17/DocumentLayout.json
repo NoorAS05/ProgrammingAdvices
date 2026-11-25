@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 20 Palindrome Matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FBDFB51-9A0D-4DE2-BB36-875B79131B57}|Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3FBDFB51-9A0D-4DE2-BB36-875B79131B57}|Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.vcxproj|solutionrelative:Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 20 Palindrome Matrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp",
+              "RelativeDocumentMoniker": "Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp",
+              "RelativeToolTip": "Problem 20 Palindrome Matrix\\Problem 20 Palindrome Matrix.cpp",
+              "ViewState": "AQIAABoAAAAAAAAAAAAAAC0AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-10T20:12:23.042Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

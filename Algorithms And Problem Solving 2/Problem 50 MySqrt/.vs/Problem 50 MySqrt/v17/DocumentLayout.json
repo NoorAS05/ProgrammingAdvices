@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 50 MySqrt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B3D5C78-3D52-4B26-91B2-918ACF13A777}|Problem 50 MySqrt\\Problem 50 MySqrt.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 50 MySqrt\\Problem 50 MySqrt\\Problem 50 MySqrt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0B3D5C78-3D52-4B26-91B2-918ACF13A777}|Problem 50 MySqrt\\Problem 50 MySqrt.vcxproj|solutionrelative:Problem 50 MySqrt\\Problem 50 MySqrt.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 50 MySqrt.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 50 MySqrt\\Problem 50 MySqrt\\Problem 50 MySqrt.cpp",
+              "RelativeDocumentMoniker": "Problem 50 MySqrt\\Problem 50 MySqrt.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 50 MySqrt\\Problem 50 MySqrt\\Problem 50 MySqrt.cpp",
+              "RelativeToolTip": "Problem 50 MySqrt\\Problem 50 MySqrt.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-08-30T14:53:05.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

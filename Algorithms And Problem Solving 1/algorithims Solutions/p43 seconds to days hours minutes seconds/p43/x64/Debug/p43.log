@@ -1,0 +1,9 @@
+﻿  p43.cpp
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(24,21): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(25,30): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(26,22): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(27,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(28,21): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(29,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+F:\c++\algorithims Solutions\p43\p43\p43.cpp(30,19): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  p43.vcxproj -> F:\c++\algorithims Solutions\p43\x64\Debug\p43.exe

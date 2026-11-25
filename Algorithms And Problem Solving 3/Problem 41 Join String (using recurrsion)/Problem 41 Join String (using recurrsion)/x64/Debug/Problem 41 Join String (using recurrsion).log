@@ -1,0 +1,4 @@
+﻿  Problem 41 Join String (using recurrsion).cpp
+F:\c++\Algorithms And Problem Solving 3\Problem 41 Join String (using recurrsion)\Problem 41 Join String (using recurrsion)\Problem 41 Join String (using recurrsion).cpp(18,23): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+F:\c++\Algorithms And Problem Solving 3\Problem 41 Join String (using recurrsion)\Problem 41 Join String (using recurrsion)\Problem 41 Join String (using recurrsion).cpp(44,4): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  Problem 41 Join String (using recurrsion).vcxproj -> F:\c++\Algorithms And Problem Solving 3\Problem 41 Join String (using recurrsion)\x64\Debug\Problem 41 reverse string.exe

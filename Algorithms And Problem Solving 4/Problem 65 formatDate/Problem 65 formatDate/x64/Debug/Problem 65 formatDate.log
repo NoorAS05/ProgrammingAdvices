@@ -1,0 +1,6 @@
+﻿  Problem 65 formatDate.cpp
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 65 formatDate\Problem 65 formatDate\Problem 65 formatDate.cpp(101,25): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 65 formatDate\Problem 65 formatDate\Problem 65 formatDate.cpp(137,12): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 65 formatDate\Problem 65 formatDate\Problem 65 formatDate.cpp(140,16): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 65 formatDate\Problem 65 formatDate\Problem 65 formatDate.cpp(60,1): warning C4715: 'DaysInMonth': not all control paths return a value
+  Problem 65 formatDate.vcxproj -> D:\E hard drive\c++\Algorithms And Problem Solving 4\Problem 65 formatDate\x64\Debug\Problem 65 formatDate.exe

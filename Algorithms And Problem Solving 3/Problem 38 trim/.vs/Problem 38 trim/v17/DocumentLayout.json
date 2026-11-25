@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 38 trim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E06279D4-79FE-4B61-BA84-1DD9E6366AFF}|Problem 38 trim\\Problem 38 trim.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 38 trim\\Problem 38 trim\\Problem 38 trim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E06279D4-79FE-4B61-BA84-1DD9E6366AFF}|Problem 38 trim\\Problem 38 trim.vcxproj|solutionrelative:Problem 38 trim\\Problem 38 trim.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 38 trim.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 38 trim\\Problem 38 trim\\Problem 38 trim.cpp",
+              "RelativeDocumentMoniker": "Problem 38 trim\\Problem 38 trim.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 38 trim\\Problem 38 trim\\Problem 38 trim.cpp",
+              "RelativeToolTip": "Problem 38 trim\\Problem 38 trim.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-14T19:42:21.107Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

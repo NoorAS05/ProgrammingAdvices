@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05B17CC7-0BF8-4749-93FD-46A15EB89725}|MyQueue.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\clsMyQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{05B17CC7-0BF8-4749-93FD-46A15EB89725}|MyQueue.vcxproj|solutionrelative:clsMyQueue.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05B17CC7-0BF8-4749-93FD-46A15EB89725}|MyQueue.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\MyQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{05B17CC7-0BF8-4749-93FD-46A15EB89725}|MyQueue.vcxproj|solutionrelative:MyQueue.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\Linked Listclass\\clsDblLinkedList.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "clsDblLinkedList.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\Linked Listclass\\clsDblLinkedList.h",
+              "RelativeDocumentMoniker": "..\\Linked Listclass\\clsDblLinkedList.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\Linked Listclass\\clsDblLinkedList.h",
+              "RelativeToolTip": "..\\Linked Listclass\\clsDblLinkedList.h",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAAANsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-10T15:43:48.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsMyQueue.h",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\clsMyQueue.h",
+              "RelativeDocumentMoniker": "clsMyQueue.h",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\clsMyQueue.h*",
+              "RelativeToolTip": "clsMyQueue.h*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-01-10T15:42:50.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyQueue.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\MyQueue.cpp",
+              "RelativeDocumentMoniker": "MyQueue.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 5\\MyQueue\\MyQueue.cpp",
+              "RelativeToolTip": "MyQueue.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-10T15:42:25.985Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

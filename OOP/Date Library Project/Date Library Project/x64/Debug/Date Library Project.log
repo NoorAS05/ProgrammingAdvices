@@ -1,0 +1,9 @@
+﻿  Date Library Project.cpp
+D:\E hard drive\c++\OOP\Date Library Project\Date Library Project\clsString.h(115,26): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Date%20Library%20Project.cpp')
+  
+D:\E hard drive\c++\OOP\Date Library Project\Date Library Project\clsString.h(136,16): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Date%20Library%20Project.cpp')
+  
+D:\E hard drive\c++\OOP\Date Library Project\Date Library Project\clsDate.h(121,1): warning C4715: 'clsDate::DaysInMonth': not all control paths return a value
+  Date Library Project.vcxproj -> D:\E hard drive\c++\OOP\Date Library Project\x64\Debug\Date Library Project.exe

@@ -1,0 +1,6 @@
+﻿  p34.cpp
+F:\c++\algorithims Solutions\p34\p34\p34.cpp(11,14): warning C4305: 'return': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p34\p34\p34.cpp(13,14): warning C4305: 'return': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p34\p34\p34.cpp(15,14): warning C4305: 'return': truncation from 'double' to 'float'
+F:\c++\algorithims Solutions\p34\p34\p34.cpp(17,14): warning C4305: 'return': truncation from 'double' to 'float'
+  p34.vcxproj -> F:\c++\algorithims Solutions\p34\x64\Debug\p34.exe

@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 12 Inverted NumberPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9FA8D77-3919-47C2-B268-DC8D3A0104D6}|Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F9FA8D77-3919-47C2-B268-DC8D3A0104D6}|Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.vcxproj|solutionrelative:Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 12 Inverted NumberPattern.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp",
+              "RelativeDocumentMoniker": "Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp",
+              "RelativeToolTip": "Problem 12 Inverted NumberPattern\\Problem 12 Inverted NumberPattern.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-04T18:18:16.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

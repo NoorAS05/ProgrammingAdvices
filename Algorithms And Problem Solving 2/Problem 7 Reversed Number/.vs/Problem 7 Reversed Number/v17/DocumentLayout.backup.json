@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 7 Reversed Number\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{314D7D0A-204E-4208-A733-65AFB43B6779}|Problem 7 Reversed Number\\Problem 7 Reversed Number.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 7 Reversed Number\\Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{314D7D0A-204E-4208-A733-65AFB43B6779}|Problem 7 Reversed Number\\Problem 7 Reversed Number.vcxproj|solutionrelative:Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 7 Reversed Number.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 7 Reversed Number\\Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp",
+              "RelativeDocumentMoniker": "Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 2\\Problem 7 Reversed Number\\Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp",
+              "RelativeToolTip": "Problem 7 Reversed Number\\Problem 7 Reversed Number.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-04T18:19:47.862Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Project 1 bank extension\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6715BE45-9134-4A00-9D5C-A87590FC32AD}|Project 1 bank extension\\Project 1 bank extension.vcxproj|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Project 1 bank extension\\Project 1 bank extension\\Project 1 bank extension.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6715BE45-9134-4A00-9D5C-A87590FC32AD}|Project 1 bank extension\\Project 1 bank extension.vcxproj|solutionrelative:Project 1 bank extension\\Project 1 bank extension.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Project bank boys\\Project bank boys.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{de1fc918-f32e-4dd7-a915-1792a051f26b}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Project bank boys.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Project bank boys\\Project bank boys.cpp",
+              "RelativeDocumentMoniker": "..\\..\\Algorithms And Problem Solving 3\\Project bank boys\\Project bank boys.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Project bank boys\\Project bank boys.cpp",
+              "RelativeToolTip": "..\\..\\Algorithms And Problem Solving 3\\Project bank boys\\Project bank boys.cpp",
+              "ViewState": "AgIAAEsBAAAAAAAAAAAAwGEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-14T08:50:24.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Project 1 bank extension.cpp",
+              "DocumentMoniker": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Project 1 bank extension\\Project 1 bank extension\\Project 1 bank extension.cpp",
+              "RelativeDocumentMoniker": "Project 1 bank extension\\Project 1 bank extension.cpp",
+              "ToolTip": "D:\\E hard drive\\c\u002B\u002B\\Algorithms And Problem Solving 4\\Project 1 bank extension\\Project 1 bank extension\\Project 1 bank extension.cpp",
+              "RelativeToolTip": "Project 1 bank extension\\Project 1 bank extension.cpp",
+              "ViewState": "AgIAAJoBAAAAAAAAAAAAwOQBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-06-13T20:55:25.703Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

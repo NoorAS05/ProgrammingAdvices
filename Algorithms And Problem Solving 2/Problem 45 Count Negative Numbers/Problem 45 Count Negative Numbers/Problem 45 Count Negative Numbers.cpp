@@ -1,0 +1,52 @@
+#include <iostream>
+#include <cstdlib>
+#include <cmath>
+using namespace std;
+
+int RandomNumber(int from, int to) {
+	int random = rand() % (to - from + 1) + from;
+	return random;
+}
+
+void AddArrayElements(int number, int Arr[100], int& length) {
+	length++;
+	Arr[length - 1] = number;
+
+}
+
+void fillAnArray(int Arr[100], int& length) {
+	cout << "Enter the array length : " << endl;
+	cin >> length;
+	for (int i = 0; i < length; i++) {
+		Arr[i] = RandomNumber(-100, 100);
+	}
+}
+
+int CountNegativeNumber(int ArrSource[100], int length) {
+	int counter = 0;
+	for (int i = 0; i < length; i++) {
+		if (ArrSource[i] < 0) {
+			counter++;
+		}
+
+	}
+	return counter;
+}
+
+void PrintArray(int Arr[100], int length) {
+	for (int i = 0; i < length; i++) {
+		cout << Arr[i] << "  ";
+	}
+	cout << "\n" << endl;
+}
+
+int main() {
+	srand((unsigned)time(NULL));
+	int Arr[100] = {}, length = 0, Arr2[100] = {}, Arr2length = 0;
+
+	fillAnArray(Arr, length);
+	cout << "\nArray 1 elements : ";
+	PrintArray(Arr, length);
+	cout << "Negative Numbers in the Array : " << CountNegativeNumber(Arr, length) << endl;
+
+}

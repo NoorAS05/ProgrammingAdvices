@@ -1,0 +1,3 @@
+﻿  p38.cpp
+F:\c++\Algorithms And Problem Solving 1\algorithims Solutions\p38 is Prime number\p38\p38.cpp(15,8): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  p38.vcxproj -> F:\c++\Algorithms And Problem Solving 1\algorithims Solutions\p38 is Prime number\x64\Debug\p38.exe

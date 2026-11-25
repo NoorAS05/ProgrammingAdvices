@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 15 count in matrix\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C1C50E6-9C25-4B98-9ADA-7B4FD68C1E55}|Problem 15 count in matrix\\Problem 15 count in matrix.vcxproj|F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 15 count in matrix\\Problem 15 count in matrix\\Problem 15 count in matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8C1C50E6-9C25-4B98-9ADA-7B4FD68C1E55}|Problem 15 count in matrix\\Problem 15 count in matrix.vcxproj|solutionrelative:Problem 15 count in matrix\\Problem 15 count in matrix.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Problem 15 count in matrix.cpp",
+              "DocumentMoniker": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 15 count in matrix\\Problem 15 count in matrix\\Problem 15 count in matrix.cpp",
+              "RelativeDocumentMoniker": "Problem 15 count in matrix\\Problem 15 count in matrix.cpp",
+              "ToolTip": "F:\\c\u002B\u002B\\Algorithms And Problem Solving 3\\Problem 15 count in matrix\\Problem 15 count in matrix\\Problem 15 count in matrix.cpp",
+              "RelativeToolTip": "Problem 15 count in matrix\\Problem 15 count in matrix.cpp",
+              "ViewState": "AQIAABoAAAAAAAAAAADwvzAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-29T21:09:55.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

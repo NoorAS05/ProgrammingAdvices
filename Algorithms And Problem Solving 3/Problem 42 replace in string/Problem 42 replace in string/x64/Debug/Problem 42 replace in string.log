@@ -1,0 +1,4 @@
+﻿  Problem 42 replace in string.cpp
+F:\c++\Algorithms And Problem Solving 3\Problem 42 replace in string\Problem 42 replace in string\Problem 42 replace in string.cpp(13,12): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+F:\c++\Algorithms And Problem Solving 3\Problem 42 replace in string\Problem 42 replace in string\Problem 42 replace in string.cpp(16,16): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  Problem 42 replace in string.vcxproj -> F:\c++\Algorithms And Problem Solving 3\Problem 42 replace in string\x64\Debug\Problem 42 replace in string.exe
